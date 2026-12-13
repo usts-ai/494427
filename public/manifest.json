@@ -1,0 +1,9 @@
+{
+  "short_name": "ThermoMur",
+  "name": "ThermoMur — Inspection thermographique",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0a0e17",
+  "background_color": "#0a0e17"
+}
